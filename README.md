@@ -1,2 +1,3 @@
 # frc-robot-template
-Template for FRC robot projects
+
+Template for FRC robot projects.
